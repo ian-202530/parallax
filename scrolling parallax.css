@@ -1,0 +1,14 @@
+html, body {
+	margin: 0;
+	padding: 0;
+	width: 800vh;
+	overflow-y: hidden;
+}
+
+.layer {
+	position: fixed;
+	top: 0;
+	left: 0;
+	height: 100vh;
+	width: auto;
+}

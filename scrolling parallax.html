@@ -1,0 +1,28 @@
+<html>
+<head>
+	<title>hi</title>
+	<link rel="stylesheet" href="scrolling parallax.css">
+</head>
+<body>
+	<img class="layer one" src="Images/layer 1.png">
+	<img class="layer two" src="Images/layer 2.png">
+	<img class="layer three" src="Images/layer 3.png">
+	<img class="layer four" src="Images/layer 4.png">
+
+	<script>
+		const layer1 = document.querySelector('.one')
+		const layer2 = document.querySelector('.two')
+		const layer3 = document.querySelector('.three')
+		const layer4 = document.querySelector('.four')
+
+		function setPositions() {
+			layer1.style.transform = 'translateX(' + (window.scrollX * -0.001) + 'px)'
+			layer2.style.transform = 'translateX(' + (window.scrollX * -0.005) + 'px)'
+			layer3.style.transform = 'translateX(' + (window.scrollX * -0.08) + 'px)'
+			layer4.style.transform = 'translateX(' + (window.scrollX * -1) + 'px)'
+		}
+
+		window.addEventListener('scroll', setPositions)
+	</script>
+</body>
+</html>
