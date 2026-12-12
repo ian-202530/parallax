@@ -15,14 +15,20 @@
 		const layer3 = document.querySelector('.three')
 		const layer4 = document.querySelector('.four')
 
-		function setPositions() {
-			layer1.style.transform = 'translateX(' + (window.scrollX * -0.001) + 'px)'
-			layer2.style.transform = 'translateX(' + (window.scrollX * -0.005) + 'px)'
-			layer3.style.transform = 'translateX(' + (window.scrollX * -0.08) + 'px)'
-			layer4.style.transform = 'translateX(' + (window.scrollX * -0.6) + 'px)'
+		let currentScroll = 0;
+
+		function smoothParallax() {
+			currentScroll += (window.scrollX - currentScroll) * 0.08;
+
+			layer1.style.transform = 'translateX(' + (currentScroll * -0.18) + 'px)';
+			layer2.style.transform = 'translateX(' + (currentScroll * -0.15) + 'px)';
+			layer3.style.transform = 'translateX(' + (currentScroll * -0.25) + 'px)';
+			layer4.style.transform = 'translateX(' + (currentScroll * -0.50) + 'px)';
+
+			requestAnimationFrame(smoothParallax); //creates frames that smoothens transition from currentScroll to window.scrollX
 		}
 
-		window.addEventListener('scroll', setPositions)
+		smoothParallax();
 	</script>
 </body>
 </html>
