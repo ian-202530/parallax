@@ -23,7 +23,7 @@ function smoothParallax() {
 	layer1.style.transform = 'translate3d(' + ((currentScroll * -0.18) + (currentMouseX * -3)) + 'px,' + (-3 * currentMouseY) + 'px, 0)';
 	layer2.style.transform = 'translate3d(' + ((currentScroll * -0.15) + (currentMouseX * -8)) + 'px,' + (-8 * currentMouseY) + 'px, 0)';
 	layer3.style.transform = 'translate3d(' + ((currentScroll * -0.25) + (currentMouseX * -30)) + 'px,' + (-30 * currentMouseY) + 'px, 0)';
-	layer4.style.transform = 'translate3d(' + ((currentScroll * -0.50) + (currentMouseX * -45)) + 'px,' + (-45 * currentMouseY) + 'px, 0)';
+	layer4.style.transform = 'translate3d(' + ((currentScroll * -0.55) + (currentMouseX * -45)) + 'px,' + (-45 * currentMouseY) + 'px, 0)';
 
 	requestAnimationFrame(smoothParallax);
 }
