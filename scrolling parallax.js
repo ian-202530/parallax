@@ -20,12 +20,12 @@ function smoothParallax() {
 	currentMouseX += (mouseX - currentMouseX) * 0.08;
 	currentMouseY += (mouseY - currentMouseY) * 0.08;
 
-	layer1.style.transform = 'translate(' + ((currentScroll * -0.18) + (currentMouseX * -3)) + 'px,' + (-3 * currentMouseY) + 'px)';
-	layer2.style.transform = 'translate(' + ((currentScroll * -0.15) + (currentMouseX * -8)) + 'px,' + (-8 * currentMouseY) + 'px)';
-	layer3.style.transform = 'translate(' + ((currentScroll * -0.25) + (currentMouseX * -30)) + 'px,' + (-30 * currentMouseY) + 'px)';
-	layer4.style.transform = 'translate(' + ((currentScroll * -0.50) + (currentMouseX * -45)) + 'px,' + (-45 * currentMouseY) + 'px)';
+	layer1.style.transform = 'translate3d(' + ((currentScroll * -0.18) + (currentMouseX * -3)) + 'px,' + (-3 * currentMouseY) + 'px, 0)';
+	layer2.style.transform = 'translate3d(' + ((currentScroll * -0.15) + (currentMouseX * -8)) + 'px,' + (-8 * currentMouseY) + 'px, 0)';
+	layer3.style.transform = 'translate3d(' + ((currentScroll * -0.25) + (currentMouseX * -30)) + 'px,' + (-30 * currentMouseY) + 'px, 0)';
+	layer4.style.transform = 'translate3d(' + ((currentScroll * -0.50) + (currentMouseX * -45)) + 'px,' + (-45 * currentMouseY) + 'px, 0)';
 
-	requestAnimationFrame(smoothParallax); //creates frames that smoothens transition from currentScroll to window.scrollX
+	requestAnimationFrame(smoothParallax);
 }
 
 smoothParallax();
