@@ -19,3 +19,27 @@ html, body {
 	pointer-events: none;
 	will-change: transform;
 }
+@keyframes pulse {
+	0%, 100% {
+		opacity: 1;
+		filter: brightness(1);
+	}
+	50% {
+		opacity: 0.65;
+		filter: brightness(1.5);
+	}
+}
+.layer.two {
+	animation: pulse 4s ease-in-out infinite;
+}
+@keyframes aurora {
+	0%, 100% {
+		filter: hue-rotate(0deg) brightness(1);
+	}
+	50% {
+		filter: hue-rotate(25deg) brightness(1.04);
+	}
+}
+.layer.one {
+	animation: aurora 8s ease-in-out infinite;
+}
