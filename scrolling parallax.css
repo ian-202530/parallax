@@ -17,4 +17,5 @@ html, body {
 	height: 106vh;
 	width: auto;
 	pointer-events: none;
+	will-change: transform;
 }
